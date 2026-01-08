@@ -7,7 +7,7 @@ from model_solution import MyAwesomeModel
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is_available() else "cpu")
 
 app = typer.Typer()
-
+##HELLO
 
 @app.command()
 def train(lr: float = 1e-3, batch_size: int = 32, epochs: int = 10) -> None:
